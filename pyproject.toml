@@ -14,5 +14,5 @@ dependencies = [
     "openai-agents>=0.7.0",
     "pandas>=3.0.0",
     "pypdf>=6.6.2",
-    "python-dotenv>=1.2.1",
+    "python-dotenv>=1.2.2",
 ]
